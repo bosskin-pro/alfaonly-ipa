@@ -13,6 +13,22 @@
 					<key>url</key>
 					<string>https://github.com/bosskin-pro/alfaonly-ipa/releases/download/v4.35.0/alfaonly.4.35.0.ipa</string>
 				</dict>
+				<dict>
+					<key>kind</key>
+					<string>display-image</string>
+					<key>needs-shine</key>
+					<false/>
+					<key>url</key>
+					<string>https://bosskin.ru/app-icons/alfaonly.png</string>
+				</dict>
+				<dict>
+					<key>kind</key>
+					<string>full-size-image</string>
+					<key>needs-shine</key>
+					<false/>
+					<key>url</key>
+					<string>https://bosskin.ru/app-icons/alfaonly.png</string>
+				</dict>
 			</array>
 			<key>metadata</key>
 			<dict>
